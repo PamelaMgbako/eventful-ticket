@@ -131,7 +131,7 @@ async function shareEvent(req:Request, res: Response){
             });
         }
 
-        const shareUrl = `http://localhost:3000/api/events/${event._id}`;
+        const shareUrl = `${process.env.BASE_URL || 'http://localhost:3000'}/api/events/${event._id}`;
         const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(`Check out this event: ${event.title} - ${shareUrl}`)}`;
         
         return res.status(200).json({

@@ -8,10 +8,15 @@ const swaggerDocument = {
     description: 'Event management and ticketing API'
   },
   servers: [
-    {
-      url: 'http://localhost:3000'
-    }
-  ],
+  {
+    url: 'https://eventfuly-ticket.onrender.com',
+    description: 'Production server'
+  },
+  {
+    url: 'http://localhost:3000',
+    description: 'Local development server'
+  }
+],
   paths: {
     // The API endpoints 
   '/api/auth/register': {
