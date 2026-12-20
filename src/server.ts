@@ -1,13 +1,12 @@
 
+import 'dotenv/config';
+
 import http from 'http';
 
 import connectDatabase from './config/database';
 
 // import app from the app.ts
 import app from './app';
-
-// import the dotenv package
-import dotenv from 'dotenv';
 
 
 //Import the redis client
@@ -16,9 +15,6 @@ import redisClient from './config/redis';
 // import the reminder scheduler
 import startReminderScheduler from './config/reminderSchedule';
 
-
-// reads the .env file and loads the variables inside it into Node.js's environment
-dotenv.config();
 
 //http server creation
 const server = http.createServer(app);
@@ -39,7 +35,7 @@ try {
 
 } catch (error) { 
   console.error({ 
-            message: 'Failed to start:', error});
+   message: 'Failed to start:', error});
     }
 }
    

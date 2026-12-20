@@ -247,7 +247,7 @@ const eventIds = events.map(event => event._id);
     const paymentRecords = await Ticket.find({
   event: { $in: eventIds },
   paymentReference: { $exists: true, $ne: null }
-}).populate('event attendee');
+}).populate('event').populate('attendee', 'full_name email');
     
     
     //  Return the payment records.

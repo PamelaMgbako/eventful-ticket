@@ -136,10 +136,9 @@ Swagger UI provides interactive API documentation, including available endpoints
 
 **Local documentation link:**
 
-[http://localhost:3000/api-docs](http://localhost:3000/api-docs)
+[http://localhost:3000/api-docs/](http://localhost:3000/api-docs/)
 
 Start the development server before opening the documentation.
-
 The documentation covers authentication, event management, applications, ticket purchases, payments, reminders, analytics, and other available API endpoints.
 
 ## Project Structure
