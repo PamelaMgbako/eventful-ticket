@@ -2,6 +2,12 @@
 
 Eventful is a backend API for managing events, handling event applications, issuing tickets, processing payments, and validating event attendance using QR codes.
 
+## Live Deployment
+
+- **Hosted API:** https://eventfuly-ticket.onrender.com
+- **Swagger API Documentation:** https://eventfuly-ticket.onrender.com/api-docs/
+- **GitHub Repository:** https://github.com/PamelaMgbako/eventful-ticket
+
 ## Features
 
 ### Authentication and Authorization
@@ -74,7 +80,7 @@ Ensure you have the following installed or available:
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/PamelaMgbako/eventful-ticket.git
 ```
 
 Navigate into the project:
@@ -98,6 +104,7 @@ PORT=3000
 MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
 PAYSTACK_SECRET_KEY=your_paystack_secret_key
+PAYSTACK_PUBLIC_KEY=your_paystack_public_key
 REDIS_URL=redis://localhost:6379
 RESEND_API_KEY=your_resend_api_key
 ```
@@ -130,15 +137,30 @@ http://localhost:3000
 npm run typecheck
 ```
 
+### 7. Build the project
+
+```bash
+npm run build
+```
+
+### 8. Start the production server
+
+```bash
+npm start
+```
+
 ## API Documentation
 
 Swagger UI provides interactive API documentation, including available endpoints and their HTTP methods.
 
-**Local documentation link:**
+**Live API Documentation:**
 
-[http://localhost:3000/api-docs/](http://localhost:3000/api-docs/)
+https://eventfuly-ticket.onrender.com/api-docs/
 
-Start the development server before opening the documentation.
+**Local API Documentation:**
+
+http://localhost:3000/api-docs/
+
 The documentation covers authentication, event management, applications, ticket purchases, payments, reminders, analytics, and other available API endpoints.
 
 ## Project Structure
@@ -157,7 +179,6 @@ eventful-ticket/
 │   ├── routes/
 │   ├── app.ts
 │   └── server.ts
-├── .env
 ├── .gitignore
 ├── package.json
 └── README.md
